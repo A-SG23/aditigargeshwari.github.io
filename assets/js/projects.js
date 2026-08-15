@@ -51,12 +51,15 @@ window.PROJECTS = [
     slug: "aeye",
     name: "aEye",
     file: "aEye.exe",
-    tagline: "eyeliner enthusiast hub",
+    tagline: "real-time eyeliner templating",
     status: "in development",
     tags: ["TypeScript", "MediaPipe", "Canvas"],
     description:
-      "faces aren't symmetric, so \"is my eyeliner even?\" needs to be " +
-      "meticulously mapped. writing the spec before the code.",
+      "\"my eyeliner's lopsided\" is something every makeup-wearer has said. " +
+      "aEye reads your eyes' own asymmetry through the webcam, then traces a " +
+      "template you follow as you apply \u2014 flagging the moment you drift " +
+      "off the line. live face-landmark tracking and per-eye geometry are " +
+      "working; the template engine is next. nothing leaves your device.",
     icon: "assets/img/icon-eye.png",
     cover: "assets/img/cover-aeye.png",
     links: { live: null, repo: null, writeup: null },
