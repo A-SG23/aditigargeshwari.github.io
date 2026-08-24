@@ -62,6 +62,6 @@ window.PROJECTS = [
       "working; the template engine is next. nothing leaves your device.",
     icon: "assets/img/icon-eye.png",
     cover: "assets/img/cover-aeye.png",
-    links: { live: null, repo: null, writeup: null },
+    links: { live: "https://a-eye-tau.vercel.app/", repo: null, writeup: null },
   },
 ];

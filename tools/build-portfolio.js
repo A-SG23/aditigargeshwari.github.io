@@ -36,7 +36,6 @@ function card(p) {
 
   const tags = (p.tags || []).map((t) => `<span>${esc(t)}</span>`).join("");
   const more = kind ? `<span class="card__more">${LABEL[kind]} &rarr;</span>` : "";
-  const live = links.live ? " card__status--live" : "";
 
   return `        ${open}
           <span class="card__bar">
@@ -54,7 +53,7 @@ function card(p) {
           <span class="card__body">
             <span class="card__title">${esc(p.name)}</span>
             <span class="card__meta">${esc(p.tagline)}</span>
-            <span class="card__status${live}">${esc(p.status)}</span>
+            <span class="card__status">${esc(p.status)}</span>
             <span class="card__tags">${tags}</span>
             <span class="card__desc">${esc(p.description)}</span>
           </span>
